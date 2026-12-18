@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+node_modules/
+dist/
+.mcp.json
+# Gmail OAuth 用戶端憑證與授權 token
+backend/secrets/
+
+# 本機個人設定（Claude Code、VS Code 任務含本機絕對路徑）
+.claude/settings.local.json
+.vscode/tasks.json
+# set_demo_caps 執行時產生的名額備份
+backend/demo_caps_backup.json
+# 報告用的圖片與簡報（只留本機）
+前端架構_修改版.png
+系統運作流程.pptx

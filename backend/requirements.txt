@@ -1,0 +1,9 @@
+Django>=6.1,<6.2
+psycopg[binary]>=3.3
+python-dotenv>=1.2
+google-api-python-client>=2.200
+google-auth-oauthlib>=1.5
+google-auth-httplib2>=0.4
+langgraph>=1.2
+langchain-core>=1.9
+langchain-ollama>=1.2
